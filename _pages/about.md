@@ -25,7 +25,16 @@ I am a Master of Mathematics graduate with specialisms in pure mathematics -- na
 
 I have worked at the University of East Anglia (UEA) in several capacities, most notably as a Post-16 Outreach Officer and Pre-16 Outreach Project Officer, designing and delivering initiatives that support young people from backgrounds underrepresented in Higher Education to explore and progress towards university. My work draws on research-informed approaches and frameworks such as [NERUPI](https://www.nerupi.co.uk/about/nerupi-framework-overview) and [Skills Builder](https://www.skillsbuilder.org/universal-framework), translating these into meaningful educational experiences and opportunities for progression.
 
-My experience spans the design, development, delivery, and evaluation of Outreach projects, including large-scale campus visits; residential summer schools; metacognition mentoring; webinars and online courses; and strategic CRM plans for diverse audience groups. I have also contributed to the development of an Outreach Curriculum, bridging the gap between the strategic aims and objectives of UEA's Access and Participation Plan and the operational design, delivery, and evaluation of outreach activity. Alongside managing large project budgets, data and evaluation, recruiting and line-managing staff, and developing relationships with colleges and external partners, I have taken on wider strategic and sector-facing responsibilities. These include developing parent and carer engagement approaches, co-leading a NERUPI working group developing a sector-wide Parents and Carers Framework, acting as UEA's primary contact for the Higher Education Liaison Officers Association (HELOA), and contributing to collaborative widening participation practice across the region.
+My experience spans the design, development, delivery, and evaluation of Outreach projects, including:
+- large-scale campus visits; residential summer schools
+- metacognition mentoring
+- webinars and online courses
+- teacher and adviser CPD
+- Multimedia resources for parents and supporters
+- strategic CRM plans for diverse audience groups. 
+I have also contributed to the development of an Outreach Curriculum, bridging the gap between the strategic aims and objectives of UEA's [Access and Participation Plan](https://www.uea.ac.uk/about/university-information/widening-participation) and the operational design, delivery, and evaluation of outreach activity. 
+
+Alongside managing large project budgets, data and evaluation, recruiting and line-managing staff, and developing relationships with colleges and external partners, I have taken on wider strategic and sector-facing responsibilities. These include developing parent and carer engagement approaches, contributions to UniTasterDays' [teachers' guide to university](/projects/2026-09-14-utd-teachers-guide/) and [parents' guide to university](/projects/2026-06-01-utd-parents-guide/), co-leading a [NERUPI](https://www.nerupi.co.uk/) working group developing a sector-wide Parents and Carers Framework, acting as UEA's primary contact for the [HELOA](https://www.heloa.ac.uk/), and contributing to collaborative widening participation practice across the region.
 
 Who am I Personally? 🥋
 ------
