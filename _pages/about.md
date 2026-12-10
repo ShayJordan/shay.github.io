@@ -32,6 +32,7 @@ My experience spans the design, development, delivery, and evaluation of Outreac
 - teacher and adviser CPD
 - Multimedia resources for parents and supporters
 - strategic CRM plans for diverse audience groups. 
+
 I have also contributed to the development of an Outreach Curriculum, bridging the gap between the strategic aims and objectives of UEA's [Access and Participation Plan](https://www.uea.ac.uk/about/university-information/widening-participation) and the operational design, delivery, and evaluation of outreach activity. 
 
 Alongside managing large project budgets, data and evaluation, recruiting and line-managing staff, and developing relationships with colleges and external partners, I have taken on wider strategic and sector-facing responsibilities. These include developing parent and carer engagement approaches, contributions to UniTasterDays' [teachers' guide to university](/projects/2026-09-14-utd-teachers-guide/) and [parents' guide to university](/projects/2026-06-01-utd-parents-guide/), co-leading a [NERUPI](https://www.nerupi.co.uk/) working group developing a sector-wide Parents and Carers Framework, acting as UEA's primary contact for the [HELOA](https://www.heloa.ac.uk/), and contributing to collaborative widening participation practice across the region.
