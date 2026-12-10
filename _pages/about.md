@@ -31,7 +31,7 @@ My experience spans the design, development, delivery, and evaluation of project
 - metacognition mentoring
 - webinars and online courses
 - teacher and adviser CPD
-- Multimedia resources for parents and supporters
+- multimedia resources for parents and supporters
 - strategic CRM plans for diverse audience groups. 
 
 I have also contributed to the development of an Outreach Curriculum, bridging the gap between the strategic aims and objectives of UEA's [Access and Participation Plan](https://www.uea.ac.uk/about/university-information/widening-participation) and the operational design, delivery, and evaluation of outreach activity. 
