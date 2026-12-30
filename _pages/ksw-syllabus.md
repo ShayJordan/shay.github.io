@@ -11,7 +11,7 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ## Fundamentals
 
-| Material | Video |
+| Material | Resource |
 |:--|:--|
 | Mohm Puhl Ki | [Watch video](https://youtu.be/i562wYMG0dU) |
 | Stretching | [Watch video](https://youtu.be/G6QKrDuTkyY) |
@@ -22,13 +22,13 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ### Forms
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Ki Cho Hyung | 기초형 | [Watch video](https://youtu.be/n4gdphDLCqg) |
 
 ### Techniques
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Sohn Ppae Ki | — | [Watch video](https://youtu.be/ia4rpCHlgKQ) |
 | Ki Bohn Soo | 기본수 | [Watch video](https://youtu.be/F-EFGb2MgpI) |
@@ -37,13 +37,13 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ### Forms
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Cho Geup Hyung | 초급형 | [Watch video](https://youtu.be/uReqx97zz9Q) |
 
 ### Techniques
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Sohn Mohk Soo | 손목수 | [Watch video](https://youtu.be/J929cFE3rW0) |
 | Eue Bohk Soo | 의복수 | [Watch video](https://youtu.be/L2oGcac1Ogs) |
@@ -52,43 +52,43 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ### Forms
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Joong Geup Hyung | 중급형 | [Watch video](https://youtu.be/B6HdACHyhDo) |
 
 ### Techniques
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Ahn Sohn Mohk Soo | 안손목수 | [Watch video](https://youtu.be/KTPVzZmo60s) |
-| Maek Chi Ki | 맥치기 | [Watch video](https://youtu.be/acktk4UlIeI) |
+| Maek Chi Ki | 맥치기 | [Watch video](https://youtu.be/acktk4UlIeI) <br/> [Pressure Point Names](/files/maek-chi-ki-maek-cha-ki.pdf) |
 
 ## Red Belt
 
 ### Forms
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Goh Geup Hyung | 고급형 | [Watch video](https://youtu.be/jj1EK0Y4QWE) |
 
 ### Techniques
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
-| Maek Cha Ki | 맥차기 | [Watch video](https://youtu.be/tG1UQUopEbA) |
+| Maek Cha Ki | 맥차기 | [Watch video](https://youtu.be/tG1UQUopEbA) <br/> [Pressure Point Names](/files/maek-chi-ki-maek-cha-ki.pdf) |
 | Joo Muhk Maga Ki Bohn Soo | 주먹막아 기본수 | [Watch video](https://youtu.be/gzIolqg0Htg) |
 
 ## Brown Belt
 
 ### Forms
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Dae Geup Hyung | 대급형 | [Watch video](https://youtu.be/1LvrS2cwVzo) |
 
 ### Techniques
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Joong Geup Sohn Mohk Soo | 중급손목수 | [Watch video](https://youtu.be/oMFta3EeHMc) |
 | Ahp Eue Bohk Soo | 앞의복수 | [Watch video](https://youtu.be/uwGZibU7HwI) |
@@ -97,20 +97,20 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ### Forms
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Guhm Moo Hyung | 검무형 | [Watch video](https://youtu.be/S-FkKWLtheI) |
 
 ### Weapons
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Bong Dol-liki | 봉돌리기 | [Watch video](https://youtu.be/B683xFEQXtU) <br/> [Watch video](https://youtu.be/RL8Zi_APheY) |
 | Sword Techniques (5) | — | — |
 
 ### Techniques
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Dee Eue Bohk Soo | 뒤의복수 | [Watch video](https://youtu.be/SgIYgyNN6nw) |
 | Kwahn Juhl Ki | 관절기 | [Watch video](https://youtu.be/kC2nA_TVfiU) |
@@ -125,13 +125,13 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ### Forms
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Baek Pahl Ki Hyung | 108기형 | [Watch video](https://youtu.be/9JD_kqXyucg) |
 
 ### Weapons
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Dahn Bong Hyung | 단봉18동작 | [Watch video](https://youtu.be/-YYC12s6AOs) |
 | Joong Bong Il Hyung | 중봉일형 | [Watch video](https://youtu.be/vK4cmcdShKU) |
@@ -143,7 +143,7 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ### Techniques
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Goh Geup Sohn Mohk Soo | 고급손목수 | — |
 | Goh Geup Eue Bohk Soo | 고급의복수 | — |
@@ -158,20 +158,20 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ### Forms
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Kyuhk Pah Hyung | 격파형 | — |
 
 ### Weapons
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Yuhk Guhm Hyung | 역검형 | — |
 | Dahn Ssang Bong Hyung | 단쌍봉형 | — |
 
 ### Techniques
 
-| Material | Korean | Notes | Video |
+| Material | Korean | Notes | Resource |
 |:--|:--|:--|:--|
 | Ji Ahp Sool | 지압술 | Pressure Points | — |
 | Yuhn Haeng Sool | 연행술 | Arrest Techniques | — |
@@ -182,21 +182,44 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ### Forms
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Sahm Bahn Cho Il Hyung | 삼방초 1형 | — |
 
 ### Weapons
 
-| Material | Korean | Video |
+| Material | Korean | Resource |
 |:--|:--|:--|
 | Dahn Ssahng Guhm Hyung | 단쌍검형 | — |
 | Chahng Hyung | 창형 | — |
+| Chahng Dae Ryuhn | 창대련 | — |
 
 ### Techniques
 
-| Material | Korean | Notes | Video |
+| Material | Korean | Notes | Resource |
 |:--|:--|:--|:--|
 | Bahk Sool | 박술 | Fan Techniques | — |
 | Pyuhng Soo | 평수 | Palm Strikes | — |
 | Bu Chae Sool | 부채술 | Headbutts | — |
+
+## Sa Bum Nim
+
+### Forms
+
+| Material | Korean | Resource |
+|:--|:--|:--|
+| Sahm Bahn Cho Ee Hyung | 삼방초 2형 | — |
+
+### Weapons
+
+| Material | Korean | Resource |
+|:--|:--|:--|
+| Ssahng Guhm Hyung | 쌍검형 | — |
+
+### Techniques
+
+| Material | Korean | Notes | Resource |
+|:--|:--|:--|:--|
+| Ssahng Jee Ahp Sool | 쌍지압술 | Double Pressure Point Techniques | — |
+| Chahl Sah Jahng | 철사장 | Iron Palm Techniques | — |
+| Bahng Wong Ki | 방원기 | Defensive Circle Techniques | — |
