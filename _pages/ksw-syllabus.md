@@ -221,8 +221,6 @@ sitemap: false
 
 A reference guide to Kuk Sool Won<sup>&reg;</sup> syllabus materials, organised by grade. Video links and additional resources are included where available.
 
-Please select your belt grade:
-
 Coloured Belt Grades
 ------
 
