@@ -1,13 +1,13 @@
 ---
 permalink: /ksw-syllabus/
-title: "Kuk Sool Won Syllabus"
-excerpt: "The Kuk Sool Won Syllabus and associated resources."
+title: "Kuk Sool Won<sup>&reg;</sup> Syllabus"
+excerpt: "The Kuk Sool Won<sup>&reg;</sup> Syllabus and associated resources."
 author_profile: false
 og_image: og_image.png
 sitemap: false
 ---
 
-A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video links and additonal resources are included where available.
+A reference guide to Kuk Sool Won<sup>&reg;</sup> syllabus materials, organised by grade. Video links and additonal resources are included where available.
 
 ## Fundamentals
 
@@ -17,7 +17,7 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 | Stretching | [▶️ video](https://youtu.be/G6QKrDuTkyY) |
 | Kicking | [▶️ video](https://youtu.be/TQ7dUZ03xqg) |
 | Guided Meditation | [▶️ video](https://youtu.be/AbGS8qQmpFQ) |
-| Kuk Sool Won Pledge | [📖 WKSA pledge](/files/ksw-pledge.pdf) |
+| Kuk Sool Won<sup>&reg;</sup> Pledge | [📖 WKSA<sup>&reg;</sup> pledge](/files/ksw-pledge.pdf) |
 
 ## White Belt
 
