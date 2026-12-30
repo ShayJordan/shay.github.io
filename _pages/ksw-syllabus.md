@@ -68,7 +68,7 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 ### Forms
 
-| Material | Korean | Notes | | Resource |
+| Material | Korean | Notes | Resource |
 |:--|:--|:--|
 | Goh Geup Hyung | 고급형 | Advanced/Intermediate Level Form | [▶️ video](https://youtu.be/jj1EK0Y4QWE) |
 
