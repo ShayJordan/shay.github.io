@@ -1,5 +1,4 @@
 ## Blue Belt
-
 ### Forms
 
 | Material | Korean | Notes | Resource |
