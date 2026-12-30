@@ -118,7 +118,7 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 | Too Ki | 투기 | Throwing Techniques | — |
 | Mohk Joul Li Ki | 목조르기 | Neck Choking Techniques | — |
 | Bahng Too Ki | 방투기 | Defence Against Throws | — |
-| Yahng Sohn Mohk Soo | 양손목수 | Techniques Against Both Hands Being Grabbed — |
+| Yahng Sohn Mohk Soo | 양손목수 | Techniques Against Both Hands Being Grabbed | — |
 | Ssahng Soo | 쌍수 | Techniques Against a Double-Handed Grab | — |
 | Dahn Doh Mahk Ki | 단도막기 | Defence Against Knife Techniques | — |
 
