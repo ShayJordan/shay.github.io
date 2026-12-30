@@ -105,8 +105,8 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 | Material | Korean | Video |
 |:--|:--|:--|
-| Bong Dol-liki | 봉돌리기 | [Watch video](https://youtu.be/B683xFEQXtU) |
-| Sword Techniques (5) | — | [Watch video](https://youtu.be/RL8Zi_APheY) |
+| Bong Dol-liki | 봉돌리기 | [Watch video](https://youtu.be/B683xFEQXtU) <br/> [Watch video](https://youtu.be/RL8Zi_APheY) |
+| Sword Techniques (5) | — | — |
 
 ### Techniques
 
