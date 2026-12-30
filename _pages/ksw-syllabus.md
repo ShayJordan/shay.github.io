@@ -76,7 +76,7 @@ A reference guide to Kuk Sool Won<sup>&reg;</sup> syllabus materials, organised 
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Maek Cha Ki | 맥차기 | Foot-Striking Techniques to Pressure Points | ▶️ [Video](https://youtu.be/tG1UQUopEbA) <br/> [Pressure Point Names](/files/maek-chi-ki-maek-cha-ki.pdf) |
+| Maek Cha Ki | 맥차기 | Foot-Striking Techniques to Pressure Points | ▶️ [Video](https://youtu.be/tG1UQUopEbA) <br/> 📖 [Pressure Points](/files/maek-chi-ki-maek-cha-ki.pdf) |
 | Joo Muhk Maga Ki Bohn Soo | 주먹막아 기본수 | Fundamental Techniques with Blocking | ▶️ [Video](https://youtu.be/gzIolqg0Htg) |
 
 ## Brown Belt
