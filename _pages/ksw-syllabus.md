@@ -17,7 +17,7 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 | Stretching | [▶️ video](https://youtu.be/G6QKrDuTkyY) |
 | Kicking | [▶️ video](https://youtu.be/TQ7dUZ03xqg) |
 | Guided Meditation | [▶️ video](https://youtu.be/AbGS8qQmpFQ) |
-| Kuk Sool Won Pledge | [📖 the pledge](/files/ksw-pledge.pdf) |
+| Kuk Sool Won Pledge | [📖 WKSA pledge](/files/ksw-pledge.pdf) |
 
 ## White Belt
 
@@ -62,7 +62,7 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
 | Ahn Sohn Mohk Soo | 안손목수 | Inside Wrist Techniques | [▶️ video](https://youtu.be/KTPVzZmo60s) |
-| Maek Chi Ki | 맥치기 | Hand-Striking Techniques to Pressure Points | [▶️ video](https://youtu.be/acktk4UlIeI) <br/> [📖 Pressure Point Names](/files/maek-chi-ki-maek-cha-ki.pdf) |
+| Maek Chi Ki | 맥치기 | Hand-Striking Techniques to Pressure Points | [▶️ video](https://youtu.be/acktk4UlIeI) <br/> [📖 pressure points](/files/maek-chi-ki-maek-cha-ki.pdf) |
 
 ## Red Belt
 
