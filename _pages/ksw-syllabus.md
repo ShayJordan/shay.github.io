@@ -17,7 +17,7 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 | Stretching | [Watch video](https://youtu.be/G6QKrDuTkyY) |
 | Kicking | [Watch video](https://youtu.be/TQ7dUZ03xqg) |
 | Guided Meditation | [Watch video](https://youtu.be/AbGS8qQmpFQ) |
-| Kuk Sool Won Pledge | [Read the Pledge](/files/ksw-pledge.pdf/) |
+| Kuk Sool Won Pledge | [Read the pledge](/files/wksa-pledge.pdf/) |
 
 ## White Belt
 
@@ -138,14 +138,14 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 | Joong Bong Il Hyung | 중봉일형 | [Watch video](https://youtu.be/vK4cmcdShKU) |
 | Bong Dae Ryuhn | 봉대련 | — |
 | Juhng Guhm Hyung | 정검형 | [Watch video](https://youtu.be/LzbG8A1H1YM) |
-| Ki Bohn Bohn | 기본본 | — |
-| Gahk Doh Bub | 각도법 | — |
-| Juhn Hwahn Bub | 전환법 | — |
 
 ### Techniques
 
 | Material | Korean | Resource |
 |:--|:--|:--|
+| Ki Bohn Bohn | 기본본 | — |
+| Gahk Doh Bub | 각도법 | — |
+| Juhn Hwahn Bub | 전환법 | — |
 | Goh Geup Sohn Mohk Soo | 고급손목수 | — |
 | Goh Geup Eue Bohk Soo | 고급의복수 | — |
 | Jah Ki | 좌기 | — |
