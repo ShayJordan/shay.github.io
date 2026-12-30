@@ -9,15 +9,6 @@ sitemap: false
 
 A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video links and additonal resources are included where available.
 
-The Kuk Sool Won syllabus is designed as a comprehensive study of Korean traditional martial arts, and is divided by belt rank. To progress to your next belt rank within Kuk Sool Won, you must satisfy the requirements set out in the following respectice testing charts:
-
-| Belt Rank(s) | Testing Chart |
-|:--|:--|
-| Under Black Belt (Juniors) | [WKSA Testing Chart](/files/ksw-coloured-belt-junior-testing-chart.pdf) |
-| Under Black Belt (Adults) | [WKSA Testing Chart](/files/ksw-coloured-belt-adult-testing-chart.pdf) |
-| Testing for KSN | [WKSA Testing Chart](/files/ksw-ksn-testing-chart.pdf) |
-| Testing for PSBN / SBN | [WKSA Testing Chart](/files/ksw-psbn-sbn-testing-chart.pdf) |
-
 ## Fundamentals
 
 | Material | Resource |
