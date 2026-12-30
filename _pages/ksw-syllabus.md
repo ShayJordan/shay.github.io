@@ -13,11 +13,11 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 | Material | Resource |
 |:--|:--|
-| Mohm Puhl Ki | [Watch video](https://youtu.be/i562wYMG0dU) |
-| Stretching | [Watch video](https://youtu.be/G6QKrDuTkyY) |
-| Kicking | [Watch video](https://youtu.be/TQ7dUZ03xqg) |
-| Guided Meditation | [Watch video](https://youtu.be/AbGS8qQmpFQ) |
-| Kuk Sool Won Pledge | [Read the pledge](/files/ksw-pledge.pdf) |
+| Mohm Puhl Ki | [▶️ video](https://youtu.be/i562wYMG0dU) |
+| Stretching | [▶️ video](https://youtu.be/G6QKrDuTkyY) |
+| Kicking | [▶️ video](https://youtu.be/TQ7dUZ03xqg) |
+| Guided Meditation | [▶️ video](https://youtu.be/AbGS8qQmpFQ) |
+| Kuk Sool Won Pledge | [📖 the pledge](/files/ksw-pledge.pdf) |
 
 ## White Belt
 
@@ -25,14 +25,14 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Ki Cho Hyung | 기초형 | Fundamental Form | [Watch video](https://youtu.be/n4gdphDLCqg) |
+| Ki Cho Hyung | 기초형 | Fundamental Form | [▶️ video](https://youtu.be/n4gdphDLCqg) |
 
 ### Techniques
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Sohn Ppae Ki | — | Escape from Wrist Grab | [Watch video](https://youtu.be/ia4rpCHlgKQ) |
-| Ki Bohn Soo | 기본수 | Fundamental Techniques | [Watch video](https://youtu.be/F-EFGb2MgpI) |
+| Sohn Ppae Ki | 손빼기 | Escape from Wrist Grab | [▶️ video](https://youtu.be/ia4rpCHlgKQ) |
+| Ki Bohn Soo | 기본수 | Fundamental Techniques | [▶️ video](https://youtu.be/F-EFGb2MgpI) |
 
 ## Yellow Belt
 
@@ -40,14 +40,14 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Cho Geup Hyung | 초급형 | Elementary Level Form | [Watch video](https://youtu.be/uReqx97zz9Q) |
+| Cho Geup Hyung | 초급형 | Elementary Level Form | [▶️ video](https://youtu.be/uReqx97zz9Q) |
 
 ### Techniques
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Sohn Mohk Soo | 손목수 | Fundamental Wrist Techniques | [Watch video](https://youtu.be/J929cFE3rW0) |
-| Eue Bohk Soo | 의복수 | Clothing Techniques | [Watch video](https://youtu.be/L2oGcac1Ogs) |
+| Sohn Mohk Soo | 손목수 | Fundamental Wrist Techniques | [▶️ video](https://youtu.be/J929cFE3rW0) |
+| Eue Bohk Soo | 의복수 | Clothing Techniques | [▶️ video](https://youtu.be/L2oGcac1Ogs) |
 
 ## Blue Belt
 
@@ -55,14 +55,14 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Joong Geup Hyung | 중급형 | Intermediate Level Form | [Watch video](https://youtu.be/B6HdACHyhDo) |
+| Joong Geup Hyung | 중급형 | Intermediate Level Form | [▶️ video](https://youtu.be/B6HdACHyhDo) |
 
 ### Techniques
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Ahn Sohn Mohk Soo | 안손목수 | Inside Wrist Techniques | [Watch video](https://youtu.be/KTPVzZmo60s) |
-| Maek Chi Ki | 맥치기 | Hand-Striking Techniques to Pressure Points | [Watch video](https://youtu.be/acktk4UlIeI) <br/> [Pressure Point Names](/files/maek-chi-ki-maek-cha-ki.pdf) |
+| Ahn Sohn Mohk Soo | 안손목수 | Inside Wrist Techniques | [▶️ video](https://youtu.be/KTPVzZmo60s) |
+| Maek Chi Ki | 맥치기 | Hand-Striking Techniques to Pressure Points | [▶️ video](https://youtu.be/acktk4UlIeI) <br/> [📖 Pressure Point Names](/files/maek-chi-ki-maek-cha-ki.pdf) |
 
 ## Red Belt
 
@@ -70,14 +70,14 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 | Material | Korean | Notes | | Resource |
 |:--|:--|:--|
-| Goh Geup Hyung | 고급형 | Advanced/Intermediate Level Form | [Watch video](https://youtu.be/jj1EK0Y4QWE) |
+| Goh Geup Hyung | 고급형 | Advanced/Intermediate Level Form | [▶️ video](https://youtu.be/jj1EK0Y4QWE) |
 
 ### Techniques
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Maek Cha Ki | 맥차기 | Foot-Striking Techniques to Pressure Points | [Watch video](https://youtu.be/tG1UQUopEbA) <br/> [Pressure Point Names](/files/maek-chi-ki-maek-cha-ki.pdf) |
-| Joo Muhk Maga Ki Bohn Soo | 주먹막아 기본수 | Fundamental Techniques with Blocking | [Watch video](https://youtu.be/gzIolqg0Htg) |
+| Maek Cha Ki | 맥차기 | Foot-Striking Techniques to Pressure Points | [▶️ video](https://youtu.be/tG1UQUopEbA) <br/> [Pressure Point Names](/files/maek-chi-ki-maek-cha-ki.pdf) |
+| Joo Muhk Maga Ki Bohn Soo | 주먹막아 기본수 | Fundamental Techniques with Blocking | [▶️ video](https://youtu.be/gzIolqg0Htg) |
 
 ## Brown Belt
 
@@ -85,14 +85,14 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Dae Geup Hyung | 대급형 | Advanced Level Form | [Watch video](https://youtu.be/1LvrS2cwVzo) |
+| Dae Geup Hyung | 대급형 | Advanced Level Form | [▶️ video](https://youtu.be/1LvrS2cwVzo) |
 
 ### Techniques
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Joong Geup Sohn Mohk Soo | 중급손목수 | Intermediate Level Wrist Techniques | [Watch video](https://youtu.be/oMFta3EeHMc) |
-| Ahp Eue Bohk Soo | 앞의복수 | Front Clothing Technique | [Watch video](https://youtu.be/uwGZibU7HwI) |
+| Joong Geup Sohn Mohk Soo | 중급손목수 | Intermediate Level Wrist Techniques | [▶️ video](https://youtu.be/oMFta3EeHMc) |
+| Ahp Eue Bohk Soo | 앞의복수 | Front Clothing Technique | [▶️ video](https://youtu.be/uwGZibU7HwI) |
 
 ## Dahn Bo Nim
 
@@ -100,21 +100,21 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Guhm Moo Hyung | 검무형 | Sword Dance Form | [Watch video](https://youtu.be/S-FkKWLtheI) |
+| Guhm Moo Hyung | 검무형 | Sword Dance Form | [▶️ video](https://youtu.be/S-FkKWLtheI) |
 
 ### Weapons
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Bong Dol-liki | 봉돌리기 | Staff Spinning Techniques | [Watch video](https://youtu.be/B683xFEQXtU) <br/> [Watch video](https://youtu.be/RL8Zi_APheY) |
+| Bong Dol-liki | 봉돌리기 | Staff Spinning Techniques | [▶️ video](https://youtu.be/B683xFEQXtU) <br/> [▶️ video](https://youtu.be/RL8Zi_APheY) |
 | Guhm Sool | 검술 | Sword Cutting Techniques (5) | — |
 
 ### Techniques
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Dee Eue Bohk Soo | 뒤의복수 | Clothing Techniques Against a Grab from Behind | [Watch video](https://youtu.be/SgIYgyNN6nw) |
-| Kwahn Juhl Ki | 관절기 | Joint Locking Techniques | [Watch video](https://youtu.be/kC2nA_TVfiU) |
+| Dee Eue Bohk Soo | 뒤의복수 | Clothing Techniques Against a Grab from Behind | [▶️ video](https://youtu.be/SgIYgyNN6nw) |
+| Kwahn Juhl Ki | 관절기 | Joint Locking Techniques | [▶️ video](https://youtu.be/kC2nA_TVfiU) |
 | Too Ki | 투기 | Throwing Techniques | — |
 | Mohk Joul Li Ki | 목조르기 | Neck Choking Techniques | — |
 | Bahng Too Ki | 방투기 | Defence Against Throws | — |
@@ -128,16 +128,16 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Baek Pahl Ki Hyung | 108기형 | 108 Movement Form | [Watch video](https://youtu.be/9JD_kqXyucg) |
+| Baek Pahl Ki Hyung | 108기형 | 108 Movement Form | [▶️ video](https://youtu.be/9JD_kqXyucg) |
 
 ### Weapons
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Dahn Bong Hyung | 단봉18동작 | Short-Staff 18 Movements | [Watch video](https://youtu.be/-YYC12s6AOs) |
-| Joong Bong Il Hyung | 중봉일형 | First Middle-Staff Form | [Watch video](https://youtu.be/vK4cmcdShKU) |
+| Dahn Bong Hyung | 단봉18동작 | Short-Staff 18 Movements | [▶️ video](https://youtu.be/-YYC12s6AOs) |
+| Joong Bong Il Hyung | 중봉일형 | First Middle-Staff Form | [▶️ video](https://youtu.be/vK4cmcdShKU) |
 | Bong Dae Ryuhn | 봉대련 | Staff Sparing | — |
-| Juhng Guhm Hyung | 정검형 | Straight Sword Form | [Watch video](https://youtu.be/LzbG8A1H1YM) |
+| Juhng Guhm Hyung | 정검형 | Straight Sword Form | [▶️ video](https://youtu.be/LzbG8A1H1YM) |
 
 ### Techniques
 
