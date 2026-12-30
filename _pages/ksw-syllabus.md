@@ -17,7 +17,7 @@ A reference guide to Kuk Sool Won syllabus materials, organised by grade. Video 
 | Stretching | [Watch video](https://youtu.be/G6QKrDuTkyY) |
 | Kicking | [Watch video](https://youtu.be/TQ7dUZ03xqg) |
 | Guided Meditation | [Watch video](https://youtu.be/AbGS8qQmpFQ) |
-| Kuk Sool Won Pledge | [Read the pledge](/files/ksw-pledge.pdf/) |
+| Kuk Sool Won Pledge | [Read the pledge](/files/ksw-pledge.pdf) |
 
 ## White Belt
 
