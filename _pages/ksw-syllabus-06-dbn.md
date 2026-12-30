@@ -2,6 +2,9 @@
 permalink: /ksw-syllabus/dbn/
 title: "Kuk Sool Won Syllabus - DBN"
 excerpt: "The Kuk Sool Won<sup>&reg;</sup> Syllabus and associated resources for DBN Level."
+header:
+  overlay_image: ksw-belt-06-dbn.png
+  overlay_filter: rgba(51, 51, 90, 0.75)
 author_profile: false
 og_image: og_image.png
 sitemap: false

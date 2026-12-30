@@ -2,6 +2,9 @@
 permalink: /ksw-syllabus/yellow-belt/
 title: "Kuk Sool Won Syllabus - Yellow Belt"
 excerpt: "The Kuk Sool Won<sup>&reg;</sup> Syllabus and associated resources for Yellow Belt Level."
+header:
+  overlay_image: ksw-belt-02-yellow.png
+  overlay_filter: rgba(51, 51, 90, 0.75)
 author_profile: false
 og_image: og_image.png
 sitemap: false

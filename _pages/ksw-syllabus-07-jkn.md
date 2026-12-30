@@ -2,6 +2,9 @@
 permalink: /ksw-syllabus/jkn/
 title: "Kuk Sool Won Syllabus - JKN"
 excerpt: "The Kuk Sool Won<sup>&reg;</sup> Syllabus and associated resources for JKN Level."
+header:
+  overlay_image: ksw-belt-07-black-1.png
+  overlay_filter: rgba(51, 51, 90, 0.75)
 author_profile: false
 og_image: og_image.png
 sitemap: false
