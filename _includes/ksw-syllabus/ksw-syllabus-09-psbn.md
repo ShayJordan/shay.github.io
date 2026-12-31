@@ -1,4 +1,4 @@
-## Pu Sa Bum Nim
+## Pu Sa Bum Nim (부사범님)
 
 ### Forms
 
