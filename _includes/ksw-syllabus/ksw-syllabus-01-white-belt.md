@@ -1,4 +1,4 @@
-## White Belt
+## White Belt (흰띠)
 
 ### Forms
 
