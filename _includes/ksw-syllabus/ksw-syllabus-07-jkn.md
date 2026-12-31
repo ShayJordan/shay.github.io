@@ -1,4 +1,4 @@
-## Jo Kyo Nim
+## Jo Kyo Nim (조교님)
 
 ### Forms
 
