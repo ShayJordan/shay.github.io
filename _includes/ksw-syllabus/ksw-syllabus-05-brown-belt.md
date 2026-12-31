@@ -1,4 +1,4 @@
-## Brown Belt
+## Brown Belt (자띠)
 
 ### Forms
 
