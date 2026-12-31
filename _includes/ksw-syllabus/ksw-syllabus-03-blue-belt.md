@@ -1,4 +1,4 @@
-## Blue Belt
+## Blue Belt (청띠)
 
 ### Forms
 
