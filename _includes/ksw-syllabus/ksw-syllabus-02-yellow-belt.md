@@ -1,4 +1,4 @@
-## Yellow Belt
+## Yellow Belt (노란띠)
 
 ### Forms
 
