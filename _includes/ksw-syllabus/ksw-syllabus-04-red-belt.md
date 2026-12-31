@@ -4,7 +4,7 @@
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Goh Geup Hyung | 고급형 | Advanced/Intermediate Level Form | ▶️ [Video](https://youtu.be/jj1EK0Y4QWE) |
+| Goh Geup Hyung | 고급형 | Intermediate Level Form | ▶️ [Video](https://youtu.be/jj1EK0Y4QWE) |
 
 ### Techniques
 
