@@ -1,4 +1,4 @@
-## Sa Bum Nim
+## Sa Bum Nim (사범님)
 
 ### Forms
 
