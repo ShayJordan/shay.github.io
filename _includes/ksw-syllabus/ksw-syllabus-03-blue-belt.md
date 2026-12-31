@@ -4,7 +4,7 @@
 
 | Material | Korean | Notes | Resource |
 |:--|:--|:--|
-| Joong Geup Hyung | 중급형 | Intermediate Level Form | ▶️ [Video](https://youtu.be/B6HdACHyhDo) |
+| Joong Geup Hyung | 중급형 | Middle Level Form | ▶️ [Video](https://youtu.be/B6HdACHyhDo) |
 
 ### Techniques
 
