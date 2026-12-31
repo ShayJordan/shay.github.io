@@ -1,4 +1,4 @@
-## Kyo Sa Nim
+## Kyo Sa Nim (교사님)
 
 ### Forms
 
