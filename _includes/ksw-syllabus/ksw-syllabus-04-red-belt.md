@@ -1,4 +1,4 @@
-## Red Belt
+## Red Belt (홍띠)
 
 ### Forms
 
