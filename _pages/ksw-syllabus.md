@@ -1,6 +1,6 @@
 ---
 permalink: /ksw-syllabus/
-title: "Kuk Sool Won Syllabus Guides"
+title: "Kuk Sool Won Syllabus"
 excerpt: "The Kuk Sool Won<sup>&reg;</sup> Syllabus and associated resources."
 header:
   overlay_image: ksw-belts.png
